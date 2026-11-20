@@ -1,0 +1,1674 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBA ONLINE | Portal Oficial de Turismo, Gastronomía y Cultura de Ibagué</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            500: '#d97706',
+                            600: '#b45309',
+                            700: '#92400e',
+                            800: '#78350f',
+                            900: '#451a03',
+                        },
+                        tolima: {
+                            green: '#046A38',
+                            emerald: '#00875A',
+                            gold: '#FFC72C',
+                            red: '#DA291C',
+                            dark: '#0f172a'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom scrollbar and aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #046A38;
+        }
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(15,23,42,0.4) 0%, rgba(15,23,42,0.95) 100%);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-tolima-green selection:text-white">
+
+    <!-- TOP ANNOUNCEMENT BAR -->
+    <div class="bg-gradient-to-r from-tolima-green via-emerald-800 to-amber-600 text-white text-xs md:text-sm py-2 px-4 text-center font-medium flex items-center justify-between shadow-inner">
+        <div class="container mx-auto flex justify-between items-center px-2">
+            <span class="flex items-center gap-2 truncate">
+                <span class="bg-white/20 text-white text-[10px] uppercase font-bold px-2 py-0.5 rounded-full">En Vivo</span>
+                <span>🎵 ¡Prepárate para el Festival Folclórico Colombiano 2026 en la Capital Musical!</span>
+            </span>
+            <div class="hidden md:flex items-center gap-4 text-xs">
+                <span class="flex items-center gap-1.5"><i class="fa-solid font-bold fa-cloud-sun text-yellow-300"></i> Ibagué: 22°C (Parcialmente nublado)</span>
+                <span class="text-white/40">|</span>
+                <span class="flex items-center gap-1"><i class="fa-solid fa-phone text-emerald-300"></i> Emergencias Turísticas: 123</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER / NAVBAR -->
+    <header id="main-header" class="sticky top-0 z-40 transition-all duration-300 glass-nav border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- BRAND LOGO -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-tolima-green via-emerald-600 to-amber-500 flex items-center justify-center text-white font-serif font-black text-2xl shadow-lg shadow-tolima-green/30 group-hover:scale-105 transition-transform">
+                        I
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xl font-extrabold tracking-tight text-white flex items-center gap-1.5 font-serif">
+                            IBA <span class="text-amber-400">ONLINE</span>
+                            <i class="fa-solid fa-music text-xs text-emerald-400 animate-pulse"></i>
+                        </span>
+                        <span class="text-[10px] tracking-widest text-slate-400 uppercase font-semibold">Capital Musical • Tolima</span>
+                    </div>
+                </a>
+
+                <!-- DESKTOP NAVIGATION -->
+                <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-300">
+                    <a href="#explora" class="hover:text-amber-400 transition-colors flex items-center gap-1.5">
+                        <i class="fa-solid fa-compass text-slate-400"></i> Explora
+                    </a>
+                    <a href="#sabores" class="hover:text-amber-400 transition-colors flex items-center gap-1.5">
+                        <i class="fa-solid fa-utensils text-slate-400"></i> Gastronomía
+                    </a>
+                    <a href="#directorio" class="hover:text-amber-400 transition-colors flex items-center gap-1.5">
+                        <i class="fa-solid fa-store text-slate-400"></i> Directorio
+                    </a>
+                    <a href="#guia-48h" class="hover:text-amber-400 transition-colors flex items-center gap-1.5">
+                        <i class="fa-solid fa-map-location-dot text-slate-400"></i> Guía 48H
+                    </a>
+                    <a href="#agenda" class="hover:text-amber-400 transition-colors flex items-center gap-1.5">
+                        <i class="fa-solid fa-calendar-days text-slate-400"></i> Agenda 2026
+                    </a>
+                </nav>
+
+                <!-- HEADER ACTIONS -->
+                <div class="flex items-center gap-3">
+                    
+                    <!-- SEARCH TRIGGER -->
+                    <button onclick="toggleSearchModal()" class="p-2.5 rounded-full bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white transition-all border border-white/10" title="Buscar en IBA ONLINE">
+                        <i class="fa-solid fa-magnifying-glass text-sm"></i>
+                    </button>
+
+                    <!-- LANGUAGE TOGGLE -->
+                    <div class="relative">
+                        <button id="lang-btn" onclick="toggleLangMenu()" class="px-3 py-1.5 rounded-full bg-slate-800/80 hover:bg-slate-700 text-xs font-semibold text-slate-200 border border-white/10 flex items-center gap-2">
+                            <span>🇨🇴 ES</span>
+                            <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                        </button>
+                        <div id="lang-menu" class="hidden absolute right-0 mt-2 w-32 bg-slate-900 border border-white/10 rounded-xl shadow-2xl py-2 z-50 text-xs">
+                            <button onclick="setLanguage('ES')" class="w-full text-left px-4 py-2 hover:bg-slate-800 text-amber-400 font-bold flex items-center gap-2">
+                                🇨🇴 Español
+                            </button>
+                            <button onclick="setLanguage('EN')" class="w-full text-left px-4 py-2 hover:bg-slate-800 text-slate-300 flex items-center gap-2">
+                                🇺🇸 English
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- ADMIN DASHBOARD TRIGGER -->
+                    <button onclick="openAdminModal()" class="hidden sm:flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-800/80 hover:bg-slate-700 text-xs font-medium text-slate-300 border border-white/10 hover:border-amber-500/50 transition">
+                        <i class="fa-solid fa-chart-line text-amber-400"></i>
+                        <span>Portal Admin</span>
+                    </button>
+
+                    <!-- REGISTER BUSINESS CTA -->
+                    <button onclick="openRegisterModal()" class="bg-gradient-to-r from-tolima-green to-emerald-600 hover:from-emerald-600 hover:to-tolima-green text-white font-semibold text-xs md:text-sm px-4 py-2.5 rounded-xl shadow-lg shadow-tolima-green/30 hover:shadow-emerald-500/40 transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-plus-circle text-amber-300"></i>
+                        <span class="hidden sm:inline">Publicar Negocio</span>
+                        <span class="sm:hidden">Publicar</span>
+                    </button>
+
+                    <!-- MOBILE MENU TOGGLE -->
+                    <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-xl bg-slate-800 text-slate-300 hover:text-white">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- MOBILE MENU OVERLAY -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-slate-900 border-b border-white/10 px-6 py-6 space-y-4">
+            <a href="#explora" onclick="toggleMobileMenu()" class="block text-base font-medium text-slate-200 hover:text-amber-400">
+                <i class="fa-solid fa-compass w-6 text-slate-400"></i> Explora
+            </a>
+            <a href="#sabores" onclick="toggleMobileMenu()" class="block text-base font-medium text-slate-200 hover:text-amber-400">
+                <i class="fa-solid fa-utensils w-6 text-slate-400"></i> Gastronomía Tradicional
+            </a>
+            <a href="#directorio" onclick="toggleMobileMenu()" class="block text-base font-medium text-slate-200 hover:text-amber-400">
+                <i class="fa-solid fa-store w-6 text-slate-400"></i> Directorio Comercial
+            </a>
+            <a href="#guia-48h" onclick="toggleMobileMenu()" class="block text-base font-medium text-slate-200 hover:text-amber-400">
+                <i class="fa-solid fa-map-location-dot w-6 text-slate-400"></i> Guía Turística 48 Horas
+            </a>
+            <a href="#agenda" onclick="toggleMobileMenu()" class="block text-base font-medium text-slate-200 hover:text-amber-400">
+                <i class="fa-solid fa-calendar-days w-6 text-slate-400"></i> Agenda Cultural 2026
+            </a>
+            <hr class="border-white/10">
+            <button onclick="toggleMobileMenu(); openAdminModal();" class="w-full text-left text-sm font-medium text-amber-400 flex items-center gap-2">
+                <i class="fa-solid fa-chart-line"></i> Acceder a Panel Institucional / Admin
+            </button>
+        </div>
+    </header>
+
+    <!-- SEARCH MODAL (INSTANT SEARCH) -->
+    <div id="search-modal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-md z-50 hidden flex items-start justify-center pt-20 px-4">
+        <div class="bg-slate-900 border border-white/15 rounded-2xl w-full max-w-2xl shadow-2xl overflow-hidden animate-in fade-in zoom-in-95 duration-200">
+            <div class="p-4 border-b border-white/10 flex items-center gap-3">
+                <i class="fa-solid fa-magnifying-glass text-slate-400 text-lg"></i>
+                <input type="text" id="modal-search-input" onkeyup="handleModalSearch()" placeholder="Busca 'Lechona', 'Cañón del Combeima', 'Glamping', 'Teatro'..." class="w-full bg-transparent text-white placeholder-slate-400 focus:outline-none text-base">
+                <button onclick="toggleSearchModal()" class="text-slate-400 hover:text-white p-1">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+            <div id="modal-search-results" class="p-4 max-h-96 overflow-y-auto space-y-2 text-sm">
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Sugerencias destacadas</p>
+                <div onclick="selectQuickSearch('Lechona')" class="p-3 rounded-xl hover:bg-slate-800 cursor-pointer flex items-center justify-between transition">
+                    <span class="flex items-center gap-3 text-slate-200 font-medium">
+                        <i class="fa-solid fa-drumstick-bite text-amber-400"></i> Lechonerías en La Pola
+                    </span>
+                    <span class="text-xs text-slate-400">Gastronomía</span>
+                </div>
+                <div onclick="selectQuickSearch('Combeima')" class="p-3 rounded-xl hover:bg-slate-800 cursor-pointer flex items-center justify-between transition">
+                    <span class="flex items-center gap-3 text-slate-200 font-medium">
+                        <i class="fa-solid fa-mountain text-emerald-400"></i> Miradores del Cañón del Combeima
+                    </span>
+                    <span class="text-xs text-slate-400">Ecoturismo</span>
+                </div>
+                <div onclick="selectQuickSearch('Panóptico')" class="p-3 rounded-xl hover:bg-slate-800 cursor-pointer flex items-center justify-between transition">
+                    <span class="flex items-center gap-3 text-slate-200 font-medium">
+                        <i class="fa-solid fa-landmark text-amber-300"></i> Complejo Cultural Panóptico de Ibagué
+                    </span>
+                    <span class="text-xs text-slate-400">Patrimonio</span>
+                </div>
+                <div onclick="selectQuickSearch('Café')" class="p-3 rounded-xl hover:bg-slate-800 cursor-pointer flex items-center justify-between transition">
+                    <span class="flex items-center gap-3 text-slate-200 font-medium">
+                        <i class="fa-solid fa-mug-hot text-amber-500"></i> Fincas Cafeteras de Alta Montaña
+                    </span>
+                    <span class="text-xs text-slate-400">Experiencias</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section id="explora" class="relative min-h-[85vh] flex items-center justify-center overflow-hidden pt-8 pb-16">
+        <!-- BACKGROUND IMAGE WITH GRADIENT OVERLAY -->
+        <div class="absolute inset-0 z-0">
+            <img id="hero-bg-img" src="https://images.unsplash.com/photo-1590523741831-ab7e8b8f9c7f?auto=format&fit=crop&w=2000&q=80" alt="Ibagué Tolima Paisaje" class="w-full h-full object-cover transition-all duration-1000 scale-105">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
+            
+            <!-- BADGE -->
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900/80 border border-emerald-500/40 text-emerald-300 text-xs md:text-sm font-semibold shadow-2xl backdrop-blur-md">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+                <span>Descubre la Capital Musical de Colombia & El Portal Turístico Oficial</span>
+            </div>
+
+            <!-- HERO TITLE -->
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold font-serif text-white tracking-tight max-w-4xl mx-auto leading-tight">
+                Ibagué es <span class="bg-gradient-to-r from-amber-300 via-amber-500 to-emerald-400 bg-clip-text text-transparent">Música, Sabor y Naturaleza</span> Indómita.
+            </h1>
+
+            <p class="text-lg sm:text-xl text-slate-200 max-w-2xl mx-auto font-light leading-relaxed">
+                Desde las alturas majestuosas del Cañón del Combeima hasta la lechona dorada de horno de barro. Explora sitios verificados, cultura viva y eventos de primer nivel en el Tolima.
+            </p>
+
+            <!-- HERO SEARCH & EXPERIENCE QUICK FINDER -->
+            <div class="max-w-4xl mx-auto bg-slate-900/90 p-4 sm:p-5 rounded-3xl border border-white/15 shadow-2xl backdrop-blur-xl">
+                <form onsubmit="event.preventDefault(); filterFromHero();" class="grid grid-cols-1 md:grid-cols-4 gap-3">
+                    
+                    <div class="flex flex-col text-left px-3 py-2 bg-slate-800/80 rounded-2xl border border-white/5">
+                        <label class="text-[10px] font-bold uppercase tracking-wider text-amber-400">¿Qué buscas?</label>
+                        <select id="hero-cat" class="bg-transparent text-white font-medium text-sm focus:outline-none cursor-pointer mt-1">
+                            <option value="all" class="bg-slate-900 text-white">Todas las experiencias</option>
+                            <option value="Gastronomía" class="bg-slate-900 text-white">Gastronomía Tradicional</option>
+                            <option value="Ecoturismo" class="bg-slate-900 text-white">Ecoturismo & Miradores</option>
+                            <option value="Patrimonio Cultural" class="bg-slate-900 text-white">Patrimonio & Cultura</option>
+                            <option value="Alojamientos" class="bg-slate-900 text-white">Glamping & Hoteles</option>
+                        </select>
+                    </div>
+
+                    <div class="flex flex-col text-left px-3 py-2 bg-slate-800/80 rounded-2xl border border-white/5">
+                        <label class="text-[10px] font-bold uppercase tracking-wider text-emerald-400">Zona / Sector</label>
+                        <select id="hero-zone" class="bg-transparent text-white font-medium text-sm focus:outline-none cursor-pointer mt-1">
+                            <option value="all" class="bg-slate-900 text-white">Todas las zonas</option>
+                            <option value="Cañón del Combeima" class="bg-slate-900 text-white">Cañón del Combeima</option>
+                            <option value="Centro Histórico" class="bg-slate-900 text-white">Centro Histórico / La Pola</option>
+                            <option value="El Salado" class="bg-slate-900 text-white">El Salado / San Bernardo</option>
+                            <option value="Mirolindo" class="bg-slate-900 text-white">Zona Rosa / Mirolindo</option>
+                        </select>
+                    </div>
+
+                    <div class="flex flex-col text-left px-3 py-2 bg-slate-800/80 rounded-2xl border border-white/5">
+                        <label class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Buscar por palabra</label>
+                        <input type="text" id="hero-keyword" placeholder="Ej. Tamal, Cascada..." class="bg-transparent text-white font-medium text-sm focus:outline-none placeholder-slate-500 mt-1">
+                    </div>
+
+                    <button type="submit" class="w-full h-full min-h-[50px] bg-gradient-to-r from-tolima-green to-emerald-600 hover:from-emerald-600 hover:to-tolima-green text-white font-bold rounded-2xl shadow-lg shadow-tolima-green/40 hover:shadow-emerald-500/50 transition-all flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-compass"></i>
+                        <span>Explorar Ahora</span>
+                    </button>
+                </form>
+            </div>
+
+            <!-- LIVE STATS BANNER -->
+            <div class="pt-6 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto text-center">
+                <div class="bg-slate-900/60 p-3 rounded-2xl border border-white/5 backdrop-blur-md">
+                    <p class="text-2xl font-extrabold text-amber-400 font-serif">350+</p>
+                    <p class="text-xs text-slate-400">Negocios Verificados</p>
+                </div>
+                <div class="bg-slate-900/60 p-3 rounded-2xl border border-white/5 backdrop-blur-md">
+                    <p class="text-2xl font-extrabold text-emerald-400 font-serif">4.9 ★</p>
+                    <p class="text-xs text-slate-400">Valoración Visitantes</p>
+                </div>
+                <div class="bg-slate-900/60 p-3 rounded-2xl border border-white/5 backdrop-blur-md">
+                    <p class="text-2xl font-extrabold text-white font-serif">100%</p>
+                    <p class="text-xs text-slate-400">Sabor Auténtico Tolimense</p>
+                </div>
+                <div class="bg-slate-900/60 p-3 rounded-2xl border border-white/5 backdrop-blur-md">
+                    <p class="text-2xl font-extrabold text-amber-400 font-serif">24/7</p>
+                    <p class="text-xs text-slate-400">Guía Turística Digital</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CATEGORIES BAR (AIRBNB/BOOKING STYLE SCROLL) -->
+    <section class="border-y border-white/10 bg-slate-900/90 sticky top-20 z-30 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center gap-3 py-4 overflow-x-auto hide-scrollbar scroll-smooth" id="category-pills">
+                <!-- Dynamically Rendered Category Pills -->
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: SABORES CON DENOMINACIÓN DE ORIGEN -->
+    <section id="sabores" class="py-20 bg-slate-950 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-amber-400 text-xs font-bold uppercase tracking-widest flex items-center gap-2">
+                        <i class="fa-solid fa-award"></i> Orgullo Gastronómico Tolimense
+                    </span>
+                    <h2 class="text-3xl sm:text-5xl font-extrabold font-serif text-white mt-2">
+                        Sabores Tradicionales Incomparables
+                    </h2>
+                </div>
+                <p class="text-slate-400 text-sm max-w-md">
+                    Platos icónicos preparados con secretos ancestrales de hornos de barro, hojas de achira y café de altura del Nevado del Tolima.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- LECHONA CARD -->
+                <div onclick="openFoodStory('lechona')" class="group relative rounded-3xl overflow-hidden glass-card hover:border-amber-500/50 transition-all duration-300 cursor-pointer flex flex-col justify-between h-96">
+                    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="Lechona Tolimense" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent"></div>
+                    <div class="relative z-10 p-4 flex justify-between items-start">
+                        <span class="bg-amber-500/90 text-slate-950 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">¡Sin Arroz!</span>
+                        <span class="w-8 h-8 rounded-full bg-slate-900/80 flex items-center justify-center text-amber-400"><i class="fa-solid fa-utensils text-xs"></i></span>
+                    </div>
+                    <div class="relative z-10 p-6 space-y-2">
+                        <h3 class="text-2xl font-bold font-serif text-white group-hover:text-amber-300 transition">Lechona Tolimense</h3>
+                        <p class="text-slate-300 text-xs line-clamp-2">Carne macerada, arveja amarilla y cuero crocante de horno de barro. Servida con insulso.</p>
+                        <span class="text-amber-400 text-xs font-semibold flex items-center gap-1 pt-2">Conoce la historia ancestral <i class="fa-solid fa-arrow-right text-[10px]"></i></span>
+                    </div>
+                </div>
+
+                <!-- TAMAL CARD -->
+                <div onclick="openFoodStory('tamal')" class="group relative rounded-3xl overflow-hidden glass-card hover:border-amber-500/50 transition-all duration-300 cursor-pointer flex flex-col justify-between h-96">
+                    <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=800&q=80" alt="Tamal Tolimense" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent"></div>
+                    <div class="relative z-10 p-4 flex justify-between items-start">
+                        <span class="bg-tolima-green/90 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Barrio La Pola</span>
+                        <span class="w-8 h-8 rounded-full bg-slate-900/80 flex items-center justify-center text-emerald-400"><i class="fa-solid fa-leaf text-xs"></i></span>
+                    </div>
+                    <div class="relative z-10 p-6 space-y-2">
+                        <h3 class="text-2xl font-bold font-serif text-white group-hover:text-amber-300 transition">Tamal Tolimense</h3>
+                        <p class="text-slate-300 text-xs line-clamp-2">Masa dorada de maíz con tocino, pollo, huevo y zanahoria, envuelto en auténtica hoja de plátano.</p>
+                        <span class="text-amber-400 text-xs font-semibold flex items-center gap-1 pt-2">Descubre su receta secreta <i class="fa-solid fa-arrow-right text-[10px]"></i></span>
+                    </div>
+                </div>
+
+                <!-- ACHIRAS CARD -->
+                <div onclick="openFoodStory('achiras')" class="group relative rounded-3xl overflow-hidden glass-card hover:border-amber-500/50 transition-all duration-300 cursor-pointer flex flex-col justify-between h-96">
+                    <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=800&q=80" alt="Achiras del Espinal e Ibagué" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent"></div>
+                    <div class="relative z-10 p-4 flex justify-between items-start">
+                        <span class="bg-amber-600/90 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Crocante & Artesanal</span>
+                        <span class="w-8 h-8 rounded-full bg-slate-900/80 flex items-center justify-center text-amber-400"><i class="fa-solid fa-cookie text-xs"></i></span>
+                    </div>
+                    <div class="relative z-10 p-6 space-y-2">
+                        <h3 class="text-2xl font-bold font-serif text-white group-hover:text-amber-300 transition">Achiras Tradicionales</h3>
+                        <p class="text-slate-300 text-xs line-clamp-2">Biscuits crocantes horneados a base de almidón de achira y queso cuajada fresca de la región.</p>
+                        <span class="text-amber-400 text-xs font-semibold flex items-center gap-1 pt-2">Ver origen de producción <i class="fa-solid fa-arrow-right text-[10px]"></i></span>
+                    </div>
+                </div>
+
+                <!-- CAFÉ CARD -->
+                <div onclick="openFoodStory('cafe')" class="group relative rounded-3xl overflow-hidden glass-card hover:border-amber-500/50 transition-all duration-300 cursor-pointer flex flex-col justify-between h-96">
+                    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80" alt="Café de Especialidad Tolima" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-transparent"></div>
+                    <div class="relative z-10 p-4 flex justify-between items-start">
+                        <span class="bg-emerald-600/90 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Origen Volcánico</span>
+                        <span class="w-8 h-8 rounded-full bg-slate-900/80 flex items-center justify-center text-emerald-300"><i class="fa-solid fa-mug-hot text-xs"></i></span>
+                    </div>
+                    <div class="relative z-10 p-6 space-y-2">
+                        <h3 class="text-2xl font-bold font-serif text-white group-hover:text-amber-300 transition">Café del Nevado</h3>
+                        <p class="text-slate-300 text-xs line-clamp-2">Cultivado a más de 1.900m con notas sensoriales a mora, panela y chocolate amargo.</p>
+                        <span class="text-amber-400 text-xs font-semibold flex items-center gap-1 pt-2">Ruta de las Fincas Cafeteras <i class="fa-solid fa-arrow-right text-[10px]"></i></span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: DIRECTORY & ADVANCED FILTERS -->
+    <section id="directorio" class="py-16 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- SECTION HEADER -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-emerald-400 text-xs font-bold uppercase tracking-widest">Guía Completa & Verificada</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold font-serif text-white mt-1">Directorio de Experiencias en Ibagué</h2>
+                </div>
+                <div class="text-right">
+                    <span id="results-count" class="text-xs font-medium text-slate-400">Mostrando <strong class="text-amber-400" id="count-number">0</strong> destinos verificados</span>
+                </div>
+            </div>
+
+            <!-- ADVANCED FILTER CONTROL PANEL -->
+            <div class="bg-slate-900 p-6 rounded-3xl border border-white/10 shadow-xl mb-10 space-y-4">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                    
+                    <!-- TEXT FILTER -->
+                    <div class="relative">
+                        <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-3.5 text-slate-400 text-sm"></i>
+                        <input type="text" id="filter-text" onkeyup="applyFilters()" placeholder="Buscar por nombre o menú..." class="w-full bg-slate-800 border border-white/10 rounded-xl pl-10 pr-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500">
+                    </div>
+
+                    <!-- ZONE FILTER -->
+                    <div>
+                        <select id="filter-zone" onchange="applyFilters()" class="w-full bg-slate-800 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500 cursor-pointer">
+                            <option value="all">📍 Todas las zonas</option>
+                            <option value="Cañón del Combeima">Cañón del Combeima</option>
+                            <option value="Centro Histórico">Centro Histórico / La Pola</option>
+                            <option value="El Salado">El Salado / San Bernardo</option>
+                            <option value="Mirolindo">Zona Rosa Mirolindo</option>
+                        </select>
+                    </div>
+
+                    <!-- PRICE FILTER -->
+                    <div>
+                        <select id="filter-price" onchange="applyFilters()" class="w-full bg-slate-800 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500 cursor-pointer">
+                            <option value="all">💰 Todos los precios</option>
+                            <option value="$">$ Económico</option>
+                            <option value="$$">$$ Moderado</option>
+                            <option value="$$$">$$$ Premium</option>
+                        </select>
+                    </div>
+
+                    <!-- SORT BY -->
+                    <div>
+                        <select id="filter-sort" onchange="applyFilters()" class="w-full bg-slate-800 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500 cursor-pointer">
+                            <option value="rating">⭐ Mejor calificados</option>
+                            <option value="name">🔤 Nombre (A-Z)</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <!-- FEATURE TOGGLES -->
+                <div class="flex flex-wrap items-center justify-between pt-3 border-t border-white/5 text-xs text-slate-300 gap-4">
+                    <div class="flex flex-wrap items-center gap-4">
+                        <label class="flex items-center gap-2 cursor-pointer hover:text-white">
+                            <input type="checkbox" id="filter-pet" onchange="applyFilters()" class="rounded bg-slate-800 border-white/20 text-amber-500 focus:ring-0">
+                            <span><i class="fa-solid fa-paw text-amber-400"></i> Pet Friendly</span>
+                        </label>
+                        <label class="flex items-center gap-2 cursor-pointer hover:text-white">
+                            <input type="checkbox" id="filter-open" onchange="applyFilters()" class="rounded bg-slate-800 border-white/20 text-emerald-500 focus:ring-0">
+                            <span><i class="fa-solid fa-clock text-emerald-400"></i> Abierto Ahora</span>
+                        </label>
+                        <label class="flex items-center gap-2 cursor-pointer hover:text-white">
+                            <input type="checkbox" id="filter-acc" onchange="applyFilters()" class="rounded bg-slate-800 border-white/20 text-blue-500 focus:ring-0">
+                            <span><i class="fa-solid fa-wheelchair text-blue-400"></i> Accesible</span>
+                        </label>
+                    </div>
+                    <button onclick="resetFilters()" class="text-slate-400 hover:text-amber-400 transition font-medium">
+                        <i class="fa-solid fa-rotate-left"></i> Restablecer Filtros
+                    </button>
+                </div>
+            </div>
+
+            <!-- BUSINESS GRID -->
+            <div id="business-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Dynamically Populated Cards -->
+            </div>
+
+            <!-- EMPTY STATE -->
+            <div id="empty-state" class="hidden text-center py-16 space-y-4">
+                <i class="fa-solid fa-compass-slash text-5xl text-slate-600"></i>
+                <h3 class="text-xl font-bold text-white">No encontramos resultados</h3>
+                <p class="text-slate-400 text-sm">Prueba ajustando los filtros de búsqueda o categoría seleccionada.</p>
+                <button onclick="resetFilters()" class="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-amber-400 font-semibold text-xs rounded-xl transition">Restablecer Filtros</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION: 48 HOURS IN IBAGUÉ ITINERARY -->
+    <section id="guia-48h" class="py-20 bg-slate-950 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+                <span class="text-amber-400 text-xs font-bold uppercase tracking-widest">Plan de Viaje Recomendado</span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold font-serif text-white">48 Horas Inolvidables en Ibagué</h2>
+                <p class="text-slate-400 text-sm">
+                    Un itinerario curado por expertos locales para vivir la mejor combinación entre la Capital Musical y el majestuoso Cañón del Combeima.
+                </p>
+            </div>
+
+            <!-- DAY SELECTOR TABS -->
+            <div class="flex justify-center mb-10">
+                <div class="bg-slate-900 p-1.5 rounded-2xl border border-white/10 flex gap-2">
+                    <button id="btn-day1" onclick="switchDay(1)" class="px-6 py-3 rounded-xl font-bold text-sm transition bg-gradient-to-r from-tolima-green to-emerald-600 text-white shadow-md">
+                        <i class="fa-solid fa-sun mr-2 text-amber-300"></i> Día 1: Cultura & Ciudad Histórica
+                    </button>
+                    <button id="btn-day2" onclick="switchDay(2)" class="px-6 py-3 rounded-xl font-bold text-sm transition text-slate-400 hover:text-white">
+                        <i class="fa-solid fa-mountain mr-2 text-emerald-400"></i> Día 2: Aventura & Cañón del Combeima
+                    </button>
+                </div>
+            </div>
+
+            <!-- ITINERARY CONTENT DAY 1 -->
+            <div id="itinerary-day1" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div class="glass-card p-6 rounded-3xl border border-white/10 relative space-y-4">
+                    <span class="text-xs font-bold text-amber-400 uppercase tracking-widest flex items-center gap-2">
+                        <i class="fa-regular fa-clock"></i> 8:30 AM - MAÑANA
+                    </span>
+                    <h3 class="text-xl font-bold text-white font-serif">Panóptico de Ibagué & Conservatorio</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Recorre una de las únicas estructuras cruciformes de Latinoamérica convertida en Museo de Arte y Memoria del Tolima. Admira la arquitectura histórica y sus salas musicales.
+                    </p>
+                    <div class="pt-2 text-xs text-emerald-400 flex items-center gap-2 font-medium">
+                        <i class="fa-solid fa-location-dot"></i> Calle 10 con Carrera 8, La Pola
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-3xl border border-white/10 relative space-y-4">
+                    <span class="text-xs font-bold text-amber-400 uppercase tracking-widest flex items-center gap-2">
+                        <i class="fa-regular fa-clock"></i> 12:30 PM - ALMUERZO
+                    </span>
+                    <h3 class="text-xl font-bold text-white font-serif">Auténtica Lechona Tolimense</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Visita las lechonerías tradicionales de La Pola. Disfruta de un plato crujiente recién salido del horno de barro servido con arepa blanca e insulso dulce de maíz.
+                    </p>
+                    <div class="pt-2 text-xs text-emerald-400 flex items-center gap-2 font-medium">
+                        <i class="fa-solid fa-location-dot"></i> Sector Gastronómico La Pola
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-3xl border border-white/10 relative space-y-4">
+                    <span class="text-xs font-bold text-amber-400 uppercase tracking-widest flex items-center gap-2">
+                        <i class="fa-regular fa-clock"></i> 6:30 PM - NOCHE
+                    </span>
+                    <h3 class="text-xl font-bold text-white font-serif">Concierto en Teatro Tolima</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Asiste a una presentación de la Orquesta Sinfónica o ensamble de bambucos en la joya republicana del Teatro Tolima en pleno centro histórico.
+                    </p>
+                    <div class="pt-2 text-xs text-emerald-400 flex items-center gap-2 font-medium">
+                        <i class="fa-solid fa-location-dot"></i> Carrera 3 # 11-56, Centro
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ITINERARY CONTENT DAY 2 -->
+            <div id="itinerary-day2" class="hidden grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div class="glass-card p-6 rounded-3xl border border-white/10 relative space-y-4">
+                    <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest flex items-center gap-2">
+                        <i class="fa-regular fa-clock"></i> 7:30 AM - MAÑANA
+                    </span>
+                    <h3 class="text-xl font-bold text-white font-serif">Ascenso al Cañón del Combeima</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Ruta ecológica hacia Villarestrepo y Juntas. Disfruta del mirador del Ecoparque Ukuku y tómate un chocolate con queso montañero observando las laderas del Nevado.
+                    </p>
+                    <div class="pt-2 text-xs text-emerald-400 flex items-center gap-2 font-medium">
+                        <i class="fa-solid fa-location-dot"></i> Corregimiento de Juntas
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-3xl border border-white/10 relative space-y-4">
+                    <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest flex items-center gap-2">
+                        <i class="fa-regular fa-clock"></i> 1:00 PM - ALMUERZO
+                    </span>
+                    <h3 class="text-xl font-bold text-white font-serif">Trucha o Sancocho Campestre</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Gastronomía campesina de alta montaña a orillas del río Combeima: Trucha al ajillo o sancocho en leña en los restaurantes tradicionales de Villa Restrepo.
+                    </p>
+                    <div class="pt-2 text-xs text-emerald-400 flex items-center gap-2 font-medium">
+                        <i class="fa-solid fa-location-dot"></i> Villa Restrepo, Vía al Cañón
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-3xl border border-white/10 relative space-y-4">
+                    <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest flex items-center gap-2">
+                        <i class="fa-regular fa-clock"></i> 4:00 PM - TARDE
+                    </span>
+                    <h3 class="text-xl font-bold text-white font-serif">Cata de Café de Especialidad</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Visita guiada por una finca cafetera orgánica. Conoce el proceso de recolección, despulpado y cata profesional de café tolimese galardonado.
+                    </p>
+                    <div class="pt-2 text-xs text-emerald-400 flex items-center gap-2 font-medium">
+                        <i class="fa-solid fa-location-dot"></i> San Bernardo / Puerto Perú
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION: CULTURAL AGENDA 2026 -->
+    <section id="agenda" class="py-20 bg-slate-900/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-amber-400 text-xs font-bold uppercase tracking-widest">Eventos Destacados 2026</span>
+                    <h2 class="text-3xl sm:text-5xl font-extrabold font-serif text-white mt-1">Agenda Cultural de Ibagué</h2>
+                </div>
+                <p class="text-slate-400 text-sm max-w-md">
+                    Vive los festivales internacionales y conciertos que posicionan a la ciudad como faro musical y de folclor en las Américas.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- EVENT 1 -->
+                <div class="glass-card p-6 rounded-3xl border border-white/10 space-y-4 flex flex-col justify-between hover:border-amber-500/50 transition duration-300">
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="bg-amber-500/20 text-amber-400 text-xs font-bold px-3 py-1 rounded-full uppercase">Junio 2026</span>
+                            <span class="text-xs text-slate-400"><i class="fa-solid fa-ticket text-emerald-400"></i> Entrada Libre</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white font-serif">51° Festival Folclórico Colombiano</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            El evento insigne de Colombia. Desfiles de carrozas, comparsas, sanjuaneros, muestras folclóricas internacionales y el Gran Reinado Nacional del Folclor.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/5 flex items-center justify-between">
+                        <span class="text-xs text-slate-400"><i class="fa-solid fa-location-dot text-amber-400"></i> Carrera 5a & Parque Murillo</span>
+                        <button onclick="showToast('¡Evento guardado en tu agenda personal!')" class="text-amber-400 hover:text-amber-300 text-xs font-bold flex items-center gap-1">
+                            <i class="fa-regular fa-bookmark"></i> Agendar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- EVENT 2 -->
+                <div class="glass-card p-6 rounded-3xl border border-white/10 space-y-4 flex flex-col justify-between hover:border-amber-500/50 transition duration-300">
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="bg-emerald-500/20 text-emerald-400 text-xs font-bold px-3 py-1 rounded-full uppercase">Marzo 2026</span>
+                            <span class="text-xs text-slate-400"><i class="fa-solid fa-ticket text-emerald-400"></i> Cultural</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white font-serif">Festival 'Príncipe de la Canción'</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Homenaje a la música andina colombiana. Duetos, compositores e intérpretes de tiples y guitarras se dan cita en el Teatro Tolima y Parque de la Música.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/5 flex items-center justify-between">
+                        <span class="text-xs text-slate-400"><i class="fa-solid fa-location-dot text-emerald-400"></i> Teatro Tolima</span>
+                        <button onclick="showToast('¡Evento guardado en tu agenda personal!')" class="text-amber-400 hover:text-amber-300 text-xs font-bold flex items-center gap-1">
+                            <i class="fa-regular fa-bookmark"></i> Agendar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- EVENT 3 -->
+                <div class="glass-card p-6 rounded-3xl border border-white/10 space-y-4 flex flex-col justify-between hover:border-amber-500/50 transition duration-300">
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="bg-blue-500/20 text-blue-400 text-xs font-bold px-3 py-1 rounded-full uppercase">Octubre 2026</span>
+                            <span class="text-xs text-slate-400"><i class="fa-solid fa-ticket text-emerald-400"></i> Conciertos</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white font-serif">Ibagué Ciudad Sonidera & Jazz</h3>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            Encuentro internacional de jazz, ritmos tropicales y fusión con artistas latinoamericanos en los jardines del Panóptico de Ibagué.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-white/5 flex items-center justify-between">
+                        <span class="text-xs text-slate-400"><i class="fa-solid fa-location-dot text-blue-400"></i> Complejo Panóptico</span>
+                        <button onclick="showToast('¡Evento guardado en tu agenda personal!')" class="text-amber-400 hover:text-amber-300 text-xs font-bold flex items-center gap-1">
+                            <i class="fa-regular fa-bookmark"></i> Agendar
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER INSTITUCIONAL -->
+    <footer class="bg-slate-950 border-t border-white/10 py-16 text-slate-400 text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                
+                <!-- COL 1 -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-tolima-green to-amber-500 flex items-center justify-center text-white font-serif font-black text-xl">
+                            I
+                        </div>
+                        <span class="text-lg font-extrabold text-white font-serif">IBA ONLINE</span>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed">
+                        Plataforma Oficial de Promoción Turística, Gastronómica y Cultural del Municipio de Ibagué, Tolima, Colombia.
+                    </p>
+                    <div class="flex items-center gap-3 text-lg text-slate-300">
+                        <a href="#" class="hover:text-amber-400"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="hover:text-amber-400"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="hover:text-amber-400"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" class="hover:text-amber-400"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- COL 2 -->
+                <div class="space-y-3">
+                    <h4 class="text-white font-bold text-sm">Explorar Ibagué</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#sabores" class="hover:text-amber-400">Ruta de la Lechona Auténtica</a></li>
+                        <li><a href="#directorio" class="hover:text-amber-400">Miradores del Combeima</a></li>
+                        <li><a href="#directorio" class="hover:text-amber-400">Glampings & Eco-lodges</a></li>
+                        <li><a href="#guia-48h" class="hover:text-amber-400">Itinerario Cultural 48 Horas</a></li>
+                        <li><a href="#agenda" class="hover:text-amber-400">Festival Folclórico 2026</a></li>
+                    </ul>
+                </div>
+
+                <!-- COL 3 -->
+                <div class="space-y-3">
+                    <h4 class="text-white font-bold text-sm">Servicios al Turista</h4>
+                    <ul class="space-y-2">
+                        <li><span class="text-slate-300 font-semibold">Policía de Turismo:</span> (607) 123-TURISMO</li>
+                        <li><span class="text-slate-300 font-semibold">Centro de Información:</span> Parque Murillo Toro</li>
+                        <li><span class="text-slate-300 font-semibold">Registro RNT:</span> Verificación Institucional</li>
+                        <li><a href="#" onclick="openRegisterModal(); return false;" class="text-emerald-400 font-bold hover:underline">Inscribir mi Negocio Ibaguereño</a></li>
+                    </ul>
+                </div>
+
+                <!-- COL 4 -->
+                <div class="space-y-4">
+                    <h4 class="text-white font-bold text-sm">Sello Capital Musical</h4>
+                    <div class="p-4 rounded-2xl bg-slate-900 border border-white/10 text-center space-y-2">
+                        <i class="fa-solid fa-award text-amber-400 text-3xl"></i>
+                        <p class="text-[11px] font-semibold text-slate-200 uppercase">UNESCO Creative City of Music</p>
+                        <p class="text-[10px] text-slate-400">Ibagué, Tolima • Colombia</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left text-slate-400">
+                <p>© 2026 IBA ONLINE. Desarrollado con orgullo en Ibagué, Tolima.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-white">Términos & Condiciones</a>
+                    <a href="#" class="hover:text-white">Política de Privacidad</a>
+                    <a href="#" class="hover:text-white">Portal Institucional</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- DETAILED BUSINESS MODAL -->
+    <div id="business-modal" class="fixed inset-0 bg-slate-950/85 backdrop-blur-md z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-slate-900 border border-white/15 rounded-3xl w-full max-w-3xl max-h-[90vh] overflow-y-auto shadow-2xl relative my-auto animate-in fade-in zoom-in-95 duration-200">
+            <button onclick="closeBusinessModal()" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-slate-950/80 hover:bg-slate-800 text-slate-300 hover:text-white flex items-center justify-center border border-white/10">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <div id="modal-business-content">
+                <!-- Dynamically Rendered Inside Modal -->
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOD STORY MODAL -->
+    <div id="food-story-modal" class="fixed inset-0 bg-slate-950/85 backdrop-blur-md z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-slate-900 border border-white/15 rounded-3xl w-full max-w-xl p-6 shadow-2xl relative space-y-4">
+            <button onclick="closeFoodStoryModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            <div id="food-story-content"></div>
+        </div>
+    </div>
+
+    <!-- REGISTER BUSINESS MULTI-STEP MODAL -->
+    <div id="register-modal" class="fixed inset-0 bg-slate-950/85 backdrop-blur-md z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-slate-900 border border-white/15 rounded-3xl w-full max-w-2xl p-6 sm:p-8 shadow-2xl relative space-y-6 my-auto">
+            <button onclick="closeRegisterModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            
+            <div>
+                <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Convocatoria Emprendedores Ibaguereños</span>
+                <h3 class="text-2xl font-bold font-serif text-white mt-1">Registra tu Negocio en IBA ONLINE</h3>
+                <p class="text-xs text-slate-400">Forma parte del directorio oficial con insignia de verificación turística.</p>
+            </div>
+
+            <!-- STEP PROGRESS BAR -->
+            <div class="flex items-center justify-between text-xs font-bold border-b border-white/10 pb-4">
+                <span id="step-1-indicator" class="text-amber-400">1. Datos Principales</span>
+                <span id="step-2-indicator" class="text-slate-500">2. Ubicación & Servicios</span>
+                <span id="step-3-indicator" class="text-slate-500">3. Verificación RNT</span>
+            </div>
+
+            <form id="register-form" onsubmit="handleRegisterSubmit(event)">
+                <!-- STEP 1 -->
+                <div id="register-step-1" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Nombre del Establecimiento *</label>
+                        <input type="text" required id="reg-name" placeholder="Ej. Lechonería Don Pedro" class="w-full bg-slate-800 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500">
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">Categoría Principal *</label>
+                            <select id="reg-cat" class="w-full bg-slate-800 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500">
+                                <option value="Gastronomía">Gastronomía Tradicional</option>
+                                <option value="Ecoturismo">Ecoturismo & Mirador</option>
+                                <option value="Patrimonio Cultural">Patrimonio Cultural / Museo</option>
+                                <option value="Alojamientos">Glamping & Alojamiento</option>
+                                <option value="Vida Nocturna">Vida Nocturna & Bar</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">Teléfono / WhatsApp *</label>
+                            <input type="tel" required id="reg-phone" placeholder="+57 310 1234567" class="w-full bg-slate-800 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500">
+                        </div>
+                    </div>
+                    <div class="pt-4 flex justify-end">
+                        <button type="button" onclick="goToStep(2)" class="px-6 py-2.5 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold text-xs rounded-xl transition">
+                            Siguiente Paso <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STEP 2 -->
+                <div id="register-step-2" class="hidden space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">Zona de Ibagué *</label>
+                            <select id="reg-zone" class="w-full bg-slate-800 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500">
+                                <option value="Cañón del Combeima">Cañón del Combeima</option>
+                                <option value="Centro Histórico">Centro Histórico / La Pola</option>
+                                <option value="El Salado">El Salado / San Bernardo</option>
+                                <option value="Mirolindo">Zona Rosa Mirolindo</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1">Rango de Precios *</label>
+                            <select id="reg-price" class="w-full bg-slate-800 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500">
+                                <option value="$">$ (Económico)</option>
+                                <option value="$$">$$ (Moderado)</option>
+                                <option value="$$$">$$$ (Premium)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Dirección Exacta / Referencia *</label>
+                        <input type="text" required id="reg-address" placeholder="Ej. Cra 3 # 10-25 La Pola" class="w-full bg-slate-800 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Descripción Breve *</label>
+                        <textarea id="reg-desc" rows="3" required placeholder="Describe especialidades, historia y ambiente..." class="w-full bg-slate-800 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500"></textarea>
+                    </div>
+                    <div class="pt-4 flex justify-between">
+                        <button type="button" onclick="goToStep(1)" class="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold text-xs rounded-xl">Atrás</button>
+                        <button type="button" onclick="goToStep(3)" class="px-6 py-2.5 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold text-xs rounded-xl">Siguiente Paso <i class="fa-solid fa-arrow-right ml-1"></i></button>
+                    </div>
+                </div>
+
+                <!-- STEP 3 -->
+                <div id="register-step-3" class="hidden space-y-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Registro Nacional de Turismo (RNT) o NIT (Opcional)</label>
+                        <input type="text" id="reg-rnt" placeholder="Ej. RNT 84920" class="w-full bg-slate-800 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none focus:border-amber-500">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="flex items-center gap-2 cursor-pointer text-xs text-slate-300">
+                            <input type="checkbox" id="reg-pet" class="rounded bg-slate-800 border-white/20 text-amber-500">
+                            <span>Es un establecimiento Pet Friendly</span>
+                        </label>
+                        <label class="flex items-center gap-2 cursor-pointer text-xs text-slate-300">
+                            <input type="checkbox" id="reg-acc" class="rounded bg-slate-800 border-white/20 text-amber-500">
+                            <span>Cuenta con acceso para personas con movilidad reducida</span>
+                        </label>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-xs text-amber-300 leading-relaxed">
+                        <i class="fa-solid fa-circle-info mr-1"></i> Tu publicación pasará por un proceso de verificación formal antes de figurar públicamente en la plataforma.
+                    </div>
+                    <div class="pt-4 flex justify-between">
+                        <button type="button" onclick="goToStep(2)" class="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold text-xs rounded-xl">Atrás</button>
+                        <button type="submit" class="px-8 py-2.5 bg-gradient-to-r from-tolima-green to-emerald-600 hover:from-emerald-600 hover:to-tolima-green text-white font-bold text-xs rounded-xl shadow-lg shadow-tolima-green/40">
+                            Enviar Solicitud de Registro
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ADMIN ANALYTICS DASHBOARD MODAL -->
+    <div id="admin-modal" class="fixed inset-0 bg-slate-950/85 backdrop-blur-md z-50 hidden flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-slate-900 border border-white/15 rounded-3xl w-full max-w-4xl p-6 sm:p-8 shadow-2xl relative space-y-6 my-auto">
+            <button onclick="closeAdminModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+            
+            <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                <div>
+                    <span class="text-xs font-bold uppercase text-amber-400 tracking-widest">Tablero Turístico e Impacto Económico</span>
+                    <h3 class="text-2xl font-bold font-serif text-white">Panel de Administración IBA ONLINE</h3>
+                </div>
+                <span class="bg-emerald-500/20 text-emerald-400 text-xs font-bold px-3 py-1 rounded-full flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Sistema En Línea
+                </span>
+            </div>
+
+            <!-- STATS COUNTERS -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                <div class="bg-slate-800/80 p-4 rounded-2xl border border-white/5">
+                    <p class="text-xs text-slate-400 font-medium">Visitas Mensuales</p>
+                    <p class="text-2xl font-black text-amber-400 font-serif mt-1">148,200</p>
+                    <span class="text-[10px] text-emerald-400 font-bold">↑ 18% vs mes anterior</span>
+                </div>
+                <div class="bg-slate-800/80 p-4 rounded-2xl border border-white/5">
+                    <p class="text-xs text-slate-400 font-medium">Negocios Registrados</p>
+                    <p class="text-2xl font-black text-white font-serif mt-1">352</p>
+                    <span class="text-[10px] text-emerald-400 font-bold">+12 nuevos esta semana</span>
+                </div>
+                <div class="bg-slate-800/80 p-4 rounded-2xl border border-white/5">
+                    <p class="text-xs text-slate-400 font-medium">Impacto Estimado</p>
+                    <p class="text-2xl font-black text-emerald-400 font-serif mt-1">$4.2M USD</p>
+                    <span class="text-[10px] text-slate-400">Sector Turístico Tolima</span>
+                </div>
+                <div class="bg-slate-800/80 p-4 rounded-2xl border border-white/5">
+                    <p class="text-xs text-slate-400 font-medium">Satisfacción Turista</p>
+                    <p class="text-2xl font-black text-amber-400 font-serif mt-1">98.4%</p>
+                    <span class="text-[10px] text-emerald-400 font-bold">Reseñas Verificadas</span>
+                </div>
+            </div>
+
+            <!-- VISITOR TRENDS BAR CHART SIMULATION -->
+            <div class="bg-slate-800/50 p-6 rounded-2xl border border-white/5 space-y-3">
+                <div class="flex justify-between items-center">
+                    <h4 class="text-sm font-bold text-white">Flujo Turístico por Mes (Miles de Personas)</h4>
+                    <span class="text-xs text-slate-400">Año 2026</span>
+                </div>
+                <div class="h-40 flex items-end justify-between gap-2 pt-6">
+                    <div class="flex-1 flex flex-col items-center gap-2">
+                        <div class="w-full bg-slate-700 hover:bg-amber-500 rounded-t-lg transition-all h-[40%] relative group">
+                            <span class="opacity-0 group-hover:opacity-100 absolute -top-6 left-1/2 -translate-x-1/2 text-[10px] bg-slate-900 text-amber-400 px-1.5 py-0.5 rounded border border-white/10">35k</span>
+                        </div>
+                        <span class="text-[10px] text-slate-400">Ene</span>
+                    </div>
+                    <div class="flex-1 flex flex-col items-center gap-2">
+                        <div class="w-full bg-slate-700 hover:bg-amber-500 rounded-t-lg transition-all h-[55%] relative group">
+                            <span class="opacity-0 group-hover:opacity-100 absolute -top-6 left-1/2 -translate-x-1/2 text-[10px] bg-slate-900 text-amber-400 px-1.5 py-0.5 rounded border border-white/10">48k</span>
+                        </div>
+                        <span class="text-[10px] text-slate-400">Feb</span>
+                    </div>
+                    <div class="flex-1 flex flex-col items-center gap-2">
+                        <div class="w-full bg-emerald-600 hover:bg-emerald-500 rounded-t-lg transition-all h-[75%] relative group">
+                            <span class="opacity-0 group-hover:opacity-100 absolute -top-6 left-1/2 -translate-x-1/2 text-[10px] bg-slate-900 text-emerald-400 px-1.5 py-0.5 rounded border border-white/10">65k (Fest. Música)</span>
+                        </div>
+                        <span class="text-[10px] text-amber-400 font-bold">Mar</span>
+                    </div>
+                    <div class="flex-1 flex flex-col items-center gap-2">
+                        <div class="w-full bg-slate-700 hover:bg-amber-500 rounded-t-lg transition-all h-[50%] relative group">
+                            <span class="opacity-0 group-hover:opacity-100 absolute -top-6 left-1/2 -translate-x-1/2 text-[10px] bg-slate-900 text-amber-400 px-1.5 py-0.5 rounded border border-white/10">42k</span>
+                        </div>
+                        <span class="text-[10px] text-slate-400">Abr</span>
+                    </div>
+                    <div class="flex-1 flex flex-col items-center gap-2">
+                        <div class="w-full bg-slate-700 hover:bg-amber-500 rounded-t-lg transition-all h-[60%] relative group">
+                            <span class="opacity-0 group-hover:opacity-100 absolute -top-6 left-1/2 -translate-x-1/2 text-[10px] bg-slate-900 text-amber-400 px-1.5 py-0.5 rounded border border-white/10">52k</span>
+                        </div>
+                        <span class="text-[10px] text-slate-400">May</span>
+                    </div>
+                    <div class="flex-1 flex flex-col items-center gap-2">
+                        <div class="w-full bg-amber-500 hover:bg-amber-400 rounded-t-lg transition-all h-[95%] relative group">
+                            <span class="opacity-0 group-hover:opacity-100 absolute -top-6 left-1/2 -translate-x-1/2 text-[10px] bg-slate-900 text-amber-300 px-1.5 py-0.5 rounded border border-white/10">92k (Folclórico)</span>
+                        </div>
+                        <span class="text-[10px] text-amber-400 font-bold">Jun</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MODERATION QUEUE -->
+            <div class="space-y-3">
+                <h4 class="text-sm font-bold text-white">Solicitudes de Registro Pendientes de Moderación</h4>
+                <div class="space-y-2">
+                    <div class="p-3 bg-slate-800/60 rounded-xl border border-white/5 flex items-center justify-between text-xs">
+                        <div>
+                            <p class="font-bold text-white">Mirador Eco-Glamping San Jorge</p>
+                            <p class="text-slate-400">Cañón del Combeima • RNT 94021</p>
+                        </div>
+                        <div class="flex gap-2">
+                            <button onclick="showToast('Solicitud Aprobada e Integrada al Directorio')" class="px-3 py-1 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-lg">Aprobar</button>
+                            <button onclick="showToast('Solicitud Rechazada')" class="px-3 py-1 bg-slate-700 hover:bg-slate-600 text-slate-300 rounded-lg">Revisar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION CONTAINER -->
+    <div id="toast-container" class="fixed bottom-6 right-6 z-50 flex flex-col gap-2"></div>
+
+    <!-- JAVASCRIPT APP LOGIC -->
+    <script>
+        // DATA STORE FOR IBAGUÉ BUSINESSES & PLACES
+        const businessesData = [
+            {
+                id: "lechona-pola",
+                name: "Lechonería Eduvina de La Pola",
+                category: "Gastronomía",
+                zone: "Centro Histórico",
+                rating: 4.9,
+                reviewsCount: 342,
+                price: "$",
+                verified: true,
+                openNow: true,
+                petFriendly: true,
+                accessible: true,
+                address: "Carrera 3 # 7-42, Barrio La Pola",
+                phone: "+57 312 458 9021",
+                image: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+                description: "La tradición viva de la auténtica Lechona Tolimense horneada durante 12 horas en horno de barro artesanal. Receta familiar sin arroz, con carne jugosa macerada y insulso tradicional de maíz.",
+                menu: [
+                    { name: "Plato de Lechona Tradicional", price: "$18.000 COP" },
+                    { name: "Cojín de Lechona para 10 personas", price: "$180.000 COP" },
+                    { name: "Insulso artesanal adicional", price: "$3.000 COP" }
+                ],
+                gallery: [
+                    "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+                    "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80"
+                ]
+            },
+            {
+                id: "mirador-ukuku",
+                name: "Ukuku Eco-Lodge & Mirador",
+                category: "Ecoturismo",
+                zone: "Cañón del Combeima",
+                rating: 5.0,
+                reviewsCount: 215,
+                price: "$$$",
+                verified: true,
+                openNow: true,
+                petFriendly: true,
+                accessible: false,
+                address: "Corregimiento Juntas, Vía al Cañón",
+                phone: "+57 315 889 1234",
+                image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80",
+                description: "Experiencia ecoturística de inmersión total frente a las imponentes laderas del Cañón del Combeima. Senderismo hacia cascadas, avistamiento de aves endémicas y café orgánico de altura.",
+                menu: [
+                    { name: "Pasadía Ecológico + Almuerzo Campestre", price: "$65.000 COP" },
+                    { name: "Noche en Glamping Domo (Pareja)", price: "$320.000 COP" },
+                    { name: "Cata Guiada de Café del Nevado", price: "$35.000 COP" }
+                ],
+                gallery: [
+                    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=80",
+                    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80"
+                ]
+            },
+            {
+                id: "panoptico-cultural",
+                name: "Complejo Cultural Panóptico de Ibagué",
+                category: "Patrimonio Cultural",
+                zone: "Centro Histórico",
+                rating: 4.8,
+                reviewsCount: 512,
+                price: "$",
+                verified: true,
+                openNow: true,
+                petFriendly: false,
+                accessible: true,
+                address: "Calle 10 con Carrera 8, La Pola",
+                phone: "+57 607 261 1234",
+                image: "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=800&q=80",
+                description: "Monumento Nacional de arquitectura cruciforme. Hoy es el epicentro de las artes del Tolima, con salas de ensayo musical, salas de exposición histórica y auditorios para eventos musicales.",
+                menu: [
+                    { name: "Entrada General y Recorrido Museo", price: "Gratuito" },
+                    { name: "Visita Guiada Histórica (Grupos)", price: "Gratuito" }
+                ],
+                gallery: [
+                    "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=800&q=80"
+                ]
+            },
+            {
+                id: "cafe-san-bernardo",
+                name: "Finca Cafetera La Dulcinea",
+                category: "Fincas Cafeteras",
+                zone: "El Salado",
+                rating: 4.9,
+                reviewsCount: 189,
+                price: "$$",
+                verified: true,
+                openNow: true,
+                petFriendly: true,
+                accessible: true,
+                address: "Vía San Bernardo Km 4",
+                phone: "+57 318 333 4567",
+                image: "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80",
+                description: "Finca cafetera boutique galardonada por sus granos con notas acarameladas y frutales. Recorrido pedagógico desde la siembra hasta la taza y tienda de café artesanal empacado al vacío.",
+                menu: [
+                    { name: "Tour del Café + Degustación 3 Variedades", price: "$40.000 COP" },
+                    { name: "Bolsa de Café Especial 500g", price: "$32.000 COP" }
+                ],
+                gallery: [
+                    "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80"
+                ]
+            },
+            {
+                id: "tamales-la-pola",
+                name: "Pastelería & Tamales La Clásica Tolimense",
+                category: "Gastronomía",
+                zone: "Centro Histórico",
+                rating: 4.8,
+                reviewsCount: 290,
+                price: "$",
+                verified: true,
+                openNow: true,
+                petFriendly: false,
+                accessible: true,
+                address: "Carrera 4 # 9-15, La Pola",
+                phone: "+57 311 902 3344",
+                image: "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=800&q=80",
+                description: "Expertos en Tamal Tolimense envuelto en hoja de achira, servido calentote en la mañana con chocolate espumoso en jarra de aluminio y pan de bono recién horneado.",
+                menu: [
+                    { name: "Tamal Especial Tolimense + Chocolate", price: "$14.000 COP" },
+                    { name: "Achiras Artesanales Paquete Grande", price: "$10.000 COP" }
+                ],
+                gallery: [
+                    "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=800&q=80"
+                ]
+            },
+            {
+                id: "glamping-nevado",
+                name: "Nevado Sky Glamping & Suites",
+                category: "Alojamientos",
+                zone: "Cañón del Combeima",
+                rating: 4.9,
+                reviewsCount: 140,
+                price: "$$$",
+                verified: true,
+                openNow: true,
+                petFriendly: false,
+                accessible: true,
+                address: "Vía Pastales - Juntas Km 12",
+                phone: "+57 317 555 9900",
+                image: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80",
+                description: "Alojamientos de lujo en domos geodésicos transparentes con jacuzzi hidromasaje privado frente a las montañas del Cañón. Cena romántica bajo las estrellas del Tolima.",
+                menu: [
+                    { name: "Noche Glamping Lujo + Jacuzzi & Desayuno", price: "$450.000 COP" },
+                    { name: "Cena Romántica 3 Tiempos", price: "$140.000 COP" }
+                ],
+                gallery: [
+                    "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80"
+                ]
+            }
+        ];
+
+        // CATEGORIES DEFINITION FOR PILLS MENU
+        const categoriesList = [
+            { id: "all", name: "Todos los Sitios", icon: "fa-border-all" },
+            { id: "Gastronomía", name: "Lechona & Tamales", icon: "fa-drumstick-bite" },
+            { id: "Ecoturismo", name: "Miradores Combeima", icon: "fa-mountain" },
+            { id: "Fincas Cafeteras", name: "Fincas Cafeteras", icon: "fa-mug-hot" },
+            { id: "Patrimonio Cultural", name: "Museos & Conservatorio", icon: "fa-landmark" },
+            { id: "Alojamientos", name: "Glamping & Eco-Lodges", icon: "fa-campground" }
+        ];
+
+        let activeCategory = "all";
+
+        // INITIALIZATION ON LOAD
+        window.addEventListener('DOMContentLoaded', () => {
+            renderCategories();
+            applyFilters();
+        });
+
+        // RENDER CATEGORY SCROLL PILLS
+        function renderCategories() {
+            const container = document.getElementById('category-pills');
+            container.innerHTML = categoriesList.map(cat => `
+                <button onclick="setCategory('${cat.id}')" class="px-4 py-2.5 rounded-full text-xs font-bold whitespace-nowrap transition-all flex items-center gap-2 border ${
+                    activeCategory === cat.id 
+                    ? 'bg-gradient-to-r from-tolima-green to-emerald-600 text-white border-emerald-400 shadow-md' 
+                    : 'bg-slate-800/80 text-slate-300 border-white/10 hover:border-amber-500/50 hover:text-white'
+                }">
+                    <i class="fa-solid ${cat.icon} ${activeCategory === cat.id ? 'text-amber-300' : 'text-slate-400'}"></i>
+                    <span>${cat.name}</span>
+                </button>
+            `).join('');
+        }
+
+        function setCategory(catId) {
+            activeCategory = catId;
+            renderCategories();
+            applyFilters();
+        }
+
+        // FILTER AND RENDER BUSINESS DIRECTORY
+        function applyFilters() {
+            const searchKeyword = document.getElementById('filter-text').value.toLowerCase();
+            const selectedZone = document.getElementById('filter-zone').value;
+            const selectedPrice = document.getElementById('filter-price').value;
+            const sortBy = document.getElementById('filter-sort').value;
+            const petOnly = document.getElementById('filter-pet').checked;
+            const openOnly = document.getElementById('filter-open').checked;
+            const accOnly = document.getElementById('filter-acc').checked;
+
+            let filtered = businessesData.filter(item => {
+                // Category Filter
+                if (activeCategory !== 'all' && item.category !== activeCategory) return false;
+                
+                // Zone Filter
+                if (selectedZone !== 'all' && item.zone !== selectedZone) return false;
+
+                // Price Filter
+                if (selectedPrice !== 'all' && item.price !== selectedPrice) return false;
+
+                // Toggle Features
+                if (petOnly && !item.petFriendly) return false;
+                if (openOnly && !item.openNow) return false;
+                if (accOnly && !item.accessible) return false;
+
+                // Keyword Search
+                if (searchKeyword) {
+                    const matchName = item.name.toLowerCase().includes(searchKeyword);
+                    const matchDesc = item.description.toLowerCase().includes(searchKeyword);
+                    const matchZone = item.zone.toLowerCase().includes(searchKeyword);
+                    if (!matchName && !matchDesc && !matchZone) return false;
+                }
+
+                return true;
+            });
+
+            // Sorting Logic
+            if (sortBy === 'rating') {
+                filtered.sort((a, b) => b.rating - a.rating);
+            } else if (sortBy === 'name') {
+                filtered.sort((a, b) => a.name.localeCompare(b.name));
+            }
+
+            renderBusinessGrid(filtered);
+        }
+
+        function renderBusinessGrid(items) {
+            const grid = document.getElementById('business-grid');
+            const emptyState = document.getElementById('empty-state');
+            const countNum = document.getElementById('count-number');
+
+            countNum.innerText = items.length;
+
+            if (items.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+
+            grid.innerHTML = items.map(item => `
+                <div class="glass-card rounded-3xl overflow-hidden hover:border-amber-500/40 transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <!-- IMAGE & BADGES -->
+                        <div class="relative h-52 overflow-hidden">
+                            <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+                            
+                            <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
+                                <span class="bg-slate-900/90 backdrop-blur-md text-amber-400 font-extrabold text-[11px] px-2.5 py-1 rounded-full border border-white/10">
+                                    ★ ${item.rating} (${item.reviewsCount})
+                                </span>
+                                ${item.verified ? `
+                                    <span class="bg-tolima-green/90 backdrop-blur-md text-white font-bold text-[10px] px-2.5 py-1 rounded-full flex items-center gap-1">
+                                        <i class="fa-solid fa-shield-halved text-amber-300"></i> Verificado
+                                    </span>
+                                ` : ''}
+                            </div>
+
+                            <div class="absolute bottom-3 left-3 right-3 flex justify-between items-end">
+                                <span class="text-xs font-semibold text-slate-300 bg-slate-950/80 px-2.5 py-1 rounded-lg border border-white/10">
+                                    📍 ${item.zone}
+                                </span>
+                                <span class="text-xs font-bold text-amber-400 bg-slate-950/80 px-2.5 py-1 rounded-lg border border-white/10">
+                                    ${item.price}
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- CONTENT -->
+                        <div class="p-5 space-y-3">
+                            <h3 class="text-xl font-bold font-serif text-white group-hover:text-amber-300 transition">${item.name}</h3>
+                            <p class="text-slate-300 text-xs line-clamp-2 leading-relaxed">${item.description}</p>
+                            
+                            <!-- FEATURE BADGES -->
+                            <div class="flex items-center gap-3 pt-2 text-[11px] text-slate-400">
+                                ${item.petFriendly ? '<span class="flex items-center gap-1 text-amber-400"><i class="fa-solid fa-paw"></i> Pet Friendly</span>' : ''}
+                                ${item.accessible ? '<span class="flex items-center gap-1 text-blue-400"><i class="fa-solid fa-wheelchair"></i> Accesible</span>' : ''}
+                                ${item.openNow ? '<span class="flex items-center gap-1 text-emerald-400"><i class="fa-solid fa-clock"></i> Abierto</span>' : ''}
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FOOTER ACTIONS -->
+                    <div class="p-5 pt-0 flex gap-2">
+                        <button onclick="openBusinessDetail('${item.id}')" class="flex-1 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold transition flex items-center justify-center gap-1.5 border border-white/5">
+                            <i class="fa-solid fa-eye text-amber-400"></i> Ver Detalles
+                        </button>
+                        <a href="https://maps.google.com/?q=${encodeURIComponent(item.name + ' Ibagué')}" target="_blank" class="px-3 py-2.5 rounded-xl bg-emerald-600/20 hover:bg-emerald-600 text-emerald-300 hover:text-white text-xs font-bold transition flex items-center justify-center border border-emerald-500/30" title="Cómo llegar">
+                            <i class="fa-solid fa-diamond-turn-right"></i>
+                        </a>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // RESET ALL FILTERS
+        function resetFilters() {
+            document.getElementById('filter-text').value = '';
+            document.getElementById('filter-zone').value = 'all';
+            document.getElementById('filter-price').value = 'all';
+            document.getElementById('filter-sort').value = 'rating';
+            document.getElementById('filter-pet').checked = false;
+            document.getElementById('filter-open').checked = false;
+            document.getElementById('filter-acc').checked = false;
+            activeCategory = 'all';
+            renderCategories();
+            applyFilters();
+        }
+
+        // FILTER FROM HERO SEARCH FORM
+        function filterFromHero() {
+            const cat = document.getElementById('hero-cat').value;
+            const zone = document.getElementById('hero-zone').value;
+            const kw = document.getElementById('hero-keyword').value;
+
+            if (cat !== 'all') activeCategory = cat;
+            renderCategories();
+
+            document.getElementById('filter-zone').value = zone;
+            document.getElementById('filter-text').value = kw;
+
+            applyFilters();
+
+            // Smooth scroll to directory
+            document.getElementById('directorio').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // OPEN DETAILED BUSINESS MODAL
+        function openBusinessDetail(id) {
+            const item = businessesData.find(b => b.id === id);
+            if (!item) return;
+
+            const modalContent = document.getElementById('modal-business-content');
+            modalContent.innerHTML = `
+                <div class="relative h-64 sm:h-80 overflow-hidden">
+                    <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+                        <div>
+                            <span class="bg-amber-500 text-slate-950 font-extrabold text-xs px-3 py-1 rounded-full uppercase tracking-wider">${item.category}</span>
+                            <h2 class="text-2xl sm:text-4xl font-extrabold font-serif text-white mt-2">${item.name}</h2>
+                        </div>
+                        <span class="text-amber-400 font-extrabold text-lg">⭐ ${item.rating} / 5.0</span>
+                    </div>
+                </div>
+
+                <div class="p-6 sm:p-8 space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                        <div class="bg-slate-800/80 p-3 rounded-2xl border border-white/5 flex items-center gap-3">
+                            <i class="fa-solid fa-location-dot text-amber-400 text-lg"></i>
+                            <div>
+                                <p class="text-slate-400 font-medium">Ubicación</p>
+                                <p class="text-white font-bold">${item.address}</p>
+                            </div>
+                        </div>
+                        <div class="bg-slate-800/80 p-3 rounded-2xl border border-white/5 flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-emerald-400 text-lg"></i>
+                            <div>
+                                <p class="text-slate-400 font-medium">Contacto / Reservas</p>
+                                <p class="text-white font-bold">${item.phone}</p>
+                            </div>
+                        </div>
+                        <div class="bg-slate-800/80 p-3 rounded-2xl border border-white/5 flex items-center gap-3">
+                            <i class="fa-solid fa-clock text-blue-400 text-lg"></i>
+                            <div>
+                                <p class="text-slate-400 font-medium">Horario de Atención</p>
+                                <p class="text-white font-bold">Lunes a Domingo (8am - 9pm)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <h4 class="text-sm font-bold text-white uppercase tracking-wider">Sobre el Establecimiento</h4>
+                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">${item.description}</p>
+                    </div>
+
+                    ${item.menu ? `
+                        <div class="space-y-3">
+                            <h4 class="text-sm font-bold text-white uppercase tracking-wider">Servicios / Platos Destacados</h4>
+                            <div class="space-y-2">
+                                ${item.menu.map(m => `
+                                    <div class="p-3 bg-slate-800/50 rounded-xl flex justify-between items-center text-xs">
+                                        <span class="text-slate-200 font-medium">${m.name}</span>
+                                        <span class="text-amber-400 font-bold">${m.price}</span>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                    ` : ''}
+
+                    <div class="pt-4 border-t border-white/10 flex flex-col sm:flex-row gap-3">
+                        <a href="https://wa.me/${item.phone.replace(/[^0-0]/g, '')}?text=Hola%20vi%20tu%20negocio%20en%20IBA%20ONLINE" target="_blank" class="flex-1 py-3 bg-gradient-to-r from-emerald-600 to-tolima-green hover:from-tolima-green hover:to-emerald-600 text-white font-bold text-xs rounded-xl shadow-lg text-center flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-base"></i> Contactar / Reservar por WhatsApp
+                        </a>
+                        <a href="https://maps.google.com/?q=${encodeURIComponent(item.name + ' Ibagué')}" target="_blank" class="py-3 px-6 bg-slate-800 hover:bg-slate-700 text-amber-400 font-bold text-xs rounded-xl text-center flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-map-location-dot"></i> Abrir en Maps
+                        </a>
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('business-modal').classList.remove('hidden');
+        }
+
+        function closeBusinessModal() {
+            document.getElementById('business-modal').classList.add('hidden');
+        }
+
+        // FOOD STORY POPUP MODAL
+        function openFoodStory(type) {
+            const container = document.getElementById('food-story-content');
+            
+            const stories = {
+                lechona: {
+                    title: "La Auténtica Lechona Tolimense",
+                    subtitle: "Denominación de Origen Tradicional",
+                    img: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+                    text: "En el Tolima, la lechona es un objeto de veneración patriótica. Su secreto radica en un cerdo entero relleno exclusivamente con carne picada adobada con cebolla larga, ajo y comino, mezclada con arveja amarilla seca. Se hornea durante 10 a 12 horas en hornos de barro alimentados con leña. ¡JAMÁS lleva arroz! Se sirve acompañada de insulso (una natilla dulce de maíz horneada en hoja) y arepa de maíz blanco sin sal."
+                },
+                tamal: {
+                    title: "Tamal Tolimense de La Pola",
+                    subtitle: "Patrimonio Gastronómico",
+                    img: "https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=800&q=80",
+                    text: "A diferencia de otras versiones del país, el tamal tolimense destaca por su forma esférica u ovoide envuelta herméticamente en hojas de achira o plátano. Contiene una masa aromática de maíz molido enriquecida con presa de pollo, carne de cerdo, tocino, huevo cocido entero, zanahoria y arveja. Es el desayuno dominical sagrado en los restaurantes tradicionales del histórico Barrio La Pola."
+                },
+                achiras: {
+                    title: "Achiras Tradicionales",
+                    subtitle: "Crocancia Artesanal Tolimense",
+                    img: "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=800&q=80",
+                    text: "Las achiras son bocados dorados y crocantes preparados con almidón de achira (planta de raíces tuberosas autóctonas) mezclado con abundante queso fresco de cuajada del Tolima y mantequilla de vaca. Se hornean a fuego alto hasta lograr un color dorado insigne. Perfectas para acompañar el café de la tarde o un sorbo de avena ibaguereña."
+                },
+                cafe: {
+                    title: "Café de Especialidad del Nevado",
+                    subtitle: "Grano de Altura Orgánico",
+                    img: "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80",
+                    text: "El Tolima es la tercera región productora de café en Colombia y líder indiscutible en taza de excelencia. Los suelos volcánicos enriquecidos por el Nevado del Tolima y los microclimas del Cañón del Combeima otorgan notas aromáticas complejas: acidez cítrica brillante, cuerpo sedoso y notas a frutos rojos, panela y cacao puro."
+                }
+            };
+
+            const data = stories[type];
+            if (!data) return;
+
+            container.innerHTML = `
+                <div class="relative h-48 rounded-2xl overflow-hidden mb-4">
+                    <img src="${data.img}" alt="${data.title}" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
+                    <div class="absolute bottom-3 left-4">
+                        <span class="text-xs font-bold text-amber-400 uppercase tracking-wider">${data.subtitle}</span>
+                        <h3 class="text-2xl font-bold font-serif text-white">${data.title}</h3>
+                    </div>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">${data.text}</p>
+                <div class="pt-4 flex justify-end">
+                    <button onclick="closeFoodStoryModal()" class="px-5 py-2 bg-slate-800 hover:bg-slate-700 text-amber-400 font-bold text-xs rounded-xl">Entendido</button>
+                </div>
+            `;
+
+            document.getElementById('food-story-modal').classList.remove('hidden');
+        }
+
+        function closeFoodStoryModal() {
+            document.getElementById('food-story-modal').classList.add('hidden');
+        }
+
+        // 48 HOURS ITINERARY TAB SWITCHER
+        function switchDay(dayNum) {
+            const btn1 = document.getElementById('btn-day1');
+            const btn2 = document.getElementById('btn-day2');
+            const day1 = document.getElementById('itinerary-day1');
+            const day2 = document.getElementById('itinerary-day2');
+
+            if (dayNum === 1) {
+                btn1.className = "px-6 py-3 rounded-xl font-bold text-sm transition bg-gradient-to-r from-tolima-green to-emerald-600 text-white shadow-md";
+                btn2.className = "px-6 py-3 rounded-xl font-bold text-sm transition text-slate-400 hover:text-white";
+                day1.classList.remove('hidden');
+                day2.classList.add('hidden');
+            } else {
+                btn2.className = "px-6 py-3 rounded-xl font-bold text-sm transition bg-gradient-to-r from-tolima-green to-emerald-600 text-white shadow-md";
+                btn1.className = "px-6 py-3 rounded-xl font-bold text-sm transition text-slate-400 hover:text-white";
+                day2.classList.remove('hidden');
+                day1.classList.add('hidden');
+            }
+        }
+
+        // INSTANT SEARCH MODAL LOGIC
+        function toggleSearchModal() {
+            const modal = document.getElementById('search-modal');
+            modal.classList.toggle('hidden');
+            if (!modal.classList.contains('hidden')) {
+                document.getElementById('modal-search-input').focus();
+            }
+        }
+
+        function handleModalSearch() {
+            const val = document.getElementById('modal-search-input').value.toLowerCase();
+            const results = document.getElementById('modal-search-results');
+            
+            if (!val) {
+                results.innerHTML = `
+                    <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Sugerencias destacadas</p>
+                    <div onclick="selectQuickSearch('Lechona')" class="p-3 rounded-xl hover:bg-slate-800 cursor-pointer flex items-center justify-between transition">
+                        <span class="flex items-center gap-3 text-slate-200 font-medium">
+                            <i class="fa-solid fa-drumstick-bite text-amber-400"></i> Lechonerías en La Pola
+                        </span>
+                        <span class="text-xs text-slate-400">Gastronomía</span>
+                    </div>
+                    <div onclick="selectQuickSearch('Combeima')" class="p-3 rounded-xl hover:bg-slate-800 cursor-pointer flex items-center justify-between transition">
+                        <span class="flex items-center gap-3 text-slate-200 font-medium">
+                            <i class="fa-solid fa-mountain text-emerald-400"></i> Miradores del Cañón del Combeima
+                        </span>
+                        <span class="text-xs text-slate-400">Ecoturismo</span>
+                    </div>
+                `;
+                return;
+            }
+
+            const matches = businessesData.filter(b => b.name.toLowerCase().includes(val) || b.description.toLowerCase().includes(val));
+            
+            if (matches.length === 0) {
+                results.innerHTML = `<p class="p-4 text-xs text-slate-400 text-center">No encontramos coincidencias para "${val}"</p>`;
+                return;
+            }
+
+            results.innerHTML = matches.map(m => `
+                <div onclick="openBusinessDetail('${m.id}'); toggleSearchModal();" class="p-3 rounded-xl hover:bg-slate-800 cursor-pointer flex items-center justify-between transition border border-white/5">
+                    <div class="flex items-center gap-3">
+                        <img src="${m.image}" class="w-10 h-10 rounded-lg object-cover">
+                        <div>
+                            <p class="text-white text-xs font-bold">${m.name}</p>
+                            <p class="text-[10px] text-slate-400">${m.zone} • ${m.category}</p>
+                        </div>
+                    </div>
+                    <span class="text-amber-400 text-xs font-bold">★ ${m.rating}</span>
+                </div>
+            `).join('');
+        }
+
+        function selectQuickSearch(term) {
+            document.getElementById('filter-text').value = term;
+            toggleSearchModal();
+            applyFilters();
+            document.getElementById('directorio').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // LANGUAGE TOGGLE SIMULATION
+        function toggleLangMenu() {
+            document.getElementById('lang-menu').classList.toggle('hidden');
+        }
+
+        function setLanguage(lang) {
+            const btn = document.getElementById('lang-btn');
+            if (lang === 'ES') {
+                btn.innerHTML = `<span>🇨🇴 ES</span> <i class="fa-solid fa-chevron-down text-[10px]"></i>`;
+                showToast('Idioma cambiado a Español');
+            } else {
+                btn.innerHTML = `<span>🇺🇸 EN</span> <i class="fa-solid fa-chevron-down text-[10px]"></i>`;
+                showToast('Language switched to English');
+            }
+            toggleLangMenu();
+        }
+
+        // MOBILE MENU TOGGLE
+        function toggleMobileMenu() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        }
+
+        // REGISTER BUSINESS MODAL LOGIC
+        function openRegisterModal() {
+            document.getElementById('register-modal').classList.remove('hidden');
+        }
+
+        function closeRegisterModal() {
+            document.getElementById('register-modal').classList.add('hidden');
+        }
+
+        function goToStep(step) {
+            document.getElementById('register-step-1').classList.add('hidden');
+            document.getElementById('register-step-2').classList.add('hidden');
+            document.getElementById('register-step-3').classList.add('hidden');
+
+            document.getElementById('step-1-indicator').className = step === 1 ? 'text-amber-400 font-bold' : 'text-slate-500';
+            document.getElementById('step-2-indicator').className = step === 2 ? 'text-amber-400 font-bold' : 'text-slate-500';
+            document.getElementById('step-3-indicator').className = step === 3 ? 'text-amber-400 font-bold' : 'text-slate-500';
+
+            document.getElementById(`register-step-${step}`).classList.remove('hidden');
+        }
+
+        function handleRegisterSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('reg-name').value;
+            closeRegisterModal();
+            showToast(`¡Solicitud enviada para "${name}"! Revisión prioritaria en 24h.`);
+            document.getElementById('register-form').reset();
+            goToStep(1);
+        }
+
+        // ADMIN DASHBOARD MODAL
+        function openAdminModal() {
+            document.getElementById('admin-modal').classList.remove('hidden');
+        }
+
+        function closeAdminModal() {
+            document.getElementById('admin-modal').classList.add('hidden');
+        }
+
+        // TOAST NOTIFICATION SYSTEM
+        function showToast(message) {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = 'bg-slate-900 border border-emerald-500/40 text-white text-xs font-semibold px-4 py-3 rounded-2xl shadow-2xl flex items-center gap-3 animate-in fade-in slide-in-from-bottom-5 duration-300';
+            toast.innerHTML = `
+                <i class="fa-solid fa-circle-check text-emerald-400 text-base"></i>
+                <span>${message}</span>
+            `;
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'transition-opacity', 'duration-300');
+                setTimeout(() => toast.remove(), 300);
+            }, 3500);
+        }
+    </script>
+</body>
+</html>
